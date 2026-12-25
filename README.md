@@ -113,7 +113,7 @@ If the panel does not open, send `NNKVR\nnkvr.log` and `NNKVR\xrhost.log`.
 
 | | Who | For |
 |:---:|---|---|
-| 🧩 | **mark-mon** | GOTGVR, the VR framework this mod is built on |
+| 🧩 | **mark-mon** | the VR framework this mod is built on |
 | 📷 | **ghostinthecamera**, **Hattiwatti** | Ni no Kuni Remastered camera tools |
 | 📷 | **Otis_Inf** | IGCS camera system |
 | 🖼️ | **Lyall** | NiNoKuniFix: screen layout research |
