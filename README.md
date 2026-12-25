@@ -8,6 +8,10 @@ Play **Ni no Kuni: Wrath of the White Witch Remastered** in full stereo 3D, in a
 
 > 🎮 Any store &nbsp;•&nbsp; 🥽 Any headset &nbsp;•&nbsp; 🕹️ Gamepad or keyboard and mouse &nbsp;•&nbsp; 🚧 Alpha
 
+
+<img width="4968" height="2670" alt="NNKVR_20261224_230311_730_left" src="https://github.com/user-attachments/assets/bc4eb90e-0277-4160-8f58-e2110ee32e07" />
+
+
 ---
 
 ## 📥 Install
