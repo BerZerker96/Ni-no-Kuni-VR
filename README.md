@@ -1,3 +1,7 @@
+
+<img width="2730" height="1536" alt="n1" src="https://github.com/user-attachments/assets/521645a8-6a02-459c-861b-03c596047262" />
+
+
 # 🧙 Ni no Kuni VR (NNKVR)
 
 Play **Ni no Kuni: Wrath of the White Witch Remastered** in full stereo 3D, in any OpenXR headset.
